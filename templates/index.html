@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi-Exchange Decision Dashboard</title>
+    <style>
+      body {
+        background: #0d1117;
+        color: #e6edf3;
+        font-family: Arial, sans-serif;
+        margin: 2rem;
+      }
+      .card {
+        border: 1px solid #30363d;
+        border-radius: 10px;
+        padding: 1.25rem;
+        max-width: 760px;
+      }
+      .hint {
+        color: #8b949e;
+      }
+      code {
+        color: #79c0ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Bot Decision Layer</h1>
+      <p>
+        This dashboard belongs to the logic that synchronizes spot, futures, and
+        arbitrage signals across exchanges.
+      </p>
+      <p class="hint">
+        Submit market snapshots to <code>POST /decide</code> and read the
+        confidence, reason, and risk controls.
+      </p>
+    </div>
+  </body>
+</html>
